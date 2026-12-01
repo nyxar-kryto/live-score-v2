@@ -1,7 +1,6 @@
 name: CI Live Score
 on:
   push:
-    branches: [main]
   pull_request:
 jobs:
   lint:
