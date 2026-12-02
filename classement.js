@@ -4,7 +4,7 @@ function calculerClassement(matchs) {
   for (const m of matchs) {
     const a = get(m.dom), b = get(m.ext);
     a.j++; b.j++;
-    a.diff += m.sd - m.se; b.diff += m.se - m.sd;
+    a.diff += m.sd - m.se; b.diff += m.se - m.sd;sssss
     if (m.sd > m.se) a.pts += 3;
     else if (m.sd < m.se) b.pts += 3;
     else { a.pts++; b.pts++; }
